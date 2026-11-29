@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:16:41Z",
+  "updated": "2026-11-29T18:32:07Z",
   "prices": {
     "AGNC": {
       "price": 8.36,
@@ -97,7 +97,7 @@
       "name": "Imunon, Inc."
     },
     "GFUZ": {
-      "price": 4.44,
+      "price": 4.385,
       "currency": "USD",
       "name": "General Fusion Group Ltd."
     },
