@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:46:36Z",
+  "updated": "2026-12-01T03:02:34Z",
   "prices": {
     "AGNC": {
       "price": 8.01,
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3653.2,
+      "price": 3649.7,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 43.18,
+      "price": 43.61,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -272,13 +272,6 @@
       "dividendRate": 4.0,
       "exDividendDate": "2026-06-25"
     },
-    "JNAF-R-A": {
-      "price": 770.0,
-      "currency": "EUR",
-      "name": "JNAF-R-A",
-      "dividendRate": 20.21,
-      "exDividendDate": "2026-07-31"
-    },
     "ERNT-R-A": {
       "price": 219.0,
       "currency": "EUR",
@@ -316,9 +309,9 @@
     }
   },
   "fx": {
-    "USD": 1.093716,
-    "GBP": 0.835011,
-    "CAD": 1.558553,
+    "USD": 1.089013,
+    "GBP": 0.834737,
+    "CAD": 1.554384,
     "HRK": 7.5345
   },
   "div_history": {
@@ -461,6 +454,10 @@
       },
       {
         "date": "2026-10-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-11-30",
         "amount": 0.12
       }
     ],
@@ -608,6 +605,10 @@
       {
         "date": "2026-10-30",
         "amount": 0.272
+      },
+      {
+        "date": "2026-11-30",
+        "amount": 0.274
       }
     ],
     "MSFT": [
@@ -1119,7 +1120,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.3331995
+        "amount": 15.3222
       },
       {
         "date": "2026-10-15",
@@ -1226,12 +1227,6 @@
         "amount": 4.0
       }
     ],
-    "JNAF-R-A": [
-      {
-        "date": "2026-07-31",
-        "amount": 20.21
-      }
-    ],
     "ERNT-R-A": [
       {
         "date": "2026-06-15",
@@ -1264,12 +1259,6 @@
     ]
   },
   "next_dividends": {
-    "AGNC": {
-      "exDate": "2026-11-30",
-      "payDate": "2026-12-09",
-      "rate": 0.12,
-      "annualRate": 1.44
-    },
     "TW.": {
       "exDate": "2026-12-01",
       "payDate": "2026-12-15",
@@ -1289,5 +1278,5 @@
       "annualRate": 0.88
     }
   },
-  "div_calendar_date": "2026-11-30"
+  "div_calendar_date": "2026-12-01"
 }
