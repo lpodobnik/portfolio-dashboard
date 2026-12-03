@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:46:34Z",
+  "updated": "2026-12-03T08:02:15Z",
   "prices": {
     "AGNC": {
       "price": 7.86,
@@ -157,7 +157,7 @@
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
     "FORTUM": {
-      "price": 23.18,
+      "price": 23.31,
       "currency": "EUR",
       "name": "Fortum Corporation"
     },
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3691.4,
+      "price": 3685.9,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 45.885,
+      "price": 45.74,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1116,7 +1116,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.409201
+        "amount": 15.4208
       },
       {
         "date": "2026-10-15",
