@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:46:36Z",
+  "updated": "2026-12-05T03:02:40Z",
   "prices": {
     "AGNC": {
       "price": 7.88,
@@ -132,7 +132,7 @@
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.54,
+      "price": 8.544,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
@@ -309,9 +309,9 @@
     }
   },
   "fx": {
-    "USD": 1.082098,
-    "GBP": 0.833808,
-    "CAD": 1.543111,
+    "USD": 1.082484,
+    "GBP": 0.834174,
+    "CAD": 1.540486,
     "HRK": 7.5345
   },
   "div_history": {
@@ -754,6 +754,10 @@
       },
       {
         "date": "2026-09-04",
+        "amount": 0.668
+      },
+      {
+        "date": "2026-12-04",
         "amount": 0.668
       }
     ],
@@ -1262,5 +1266,5 @@
       "annualRate": 0.88
     }
   },
-  "div_calendar_date": "2026-12-04"
+  "div_calendar_date": "2026-12-05"
 }
