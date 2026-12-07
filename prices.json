@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:02:08Z",
+  "updated": "2026-12-07T21:16:46Z",
   "prices": {
     "AGNC": {
       "price": 7.74,
@@ -32,7 +32,7 @@
       "name": "CRISPR Therapeutics AG"
     },
     "IONQ": {
-      "price": 31.205,
+      "price": 31.21,
       "currency": "USD",
       "name": "IonQ, Inc."
     },
@@ -57,7 +57,7 @@
       "name": "Lineage Cell Therapeutics, Inc."
     },
     "DOCN": {
-      "price": 75.935,
+      "price": 75.96,
       "currency": "USD",
       "name": "DigitalOcean Holdings, Inc."
     },
@@ -72,7 +72,7 @@
       "name": "QuantumScape Corporation"
     },
     "SMR": {
-      "price": 3.25,
+      "price": 3.24,
       "currency": "USD",
       "name": "NuScale Power Corporation"
     },
@@ -102,7 +102,7 @@
       "name": "General Fusion Group Ltd."
     },
     "BRK.B": {
-      "price": 576.33,
+      "price": 576.39,
       "currency": "USD",
       "name": "Berkshire Hathaway Inc. New"
     },
@@ -202,7 +202,7 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3803.6,
+      "price": 3803.7,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
@@ -1116,7 +1116,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.3876
+        "amount": 15.3902
       },
       {
         "date": "2026-10-15",
