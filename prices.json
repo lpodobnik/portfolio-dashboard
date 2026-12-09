@@ -1,10 +1,50 @@
 {
-  "updated": "2026-12-09T13:20:02Z",
+  "updated": "2026-12-09T13:32:00Z",
   "prices": {
+    "AGNC": {
+      "price": 7.63,
+      "currency": "USD",
+      "name": "AGNC Investment Corp."
+    },
+    "O": {
+      "price": 59.26,
+      "currency": "USD",
+      "name": "Realty Income Corporation"
+    },
+    "AMZN": {
+      "price": 259.43,
+      "currency": "USD",
+      "name": "Amazon.com, Inc."
+    },
+    "MSFT": {
+      "price": 476.88,
+      "currency": "USD",
+      "name": "Microsoft Corporation"
+    },
+    "NVDA": {
+      "price": 129.86,
+      "currency": "USD",
+      "name": "NVIDIA Corporation"
+    },
     "CRSP": {
       "price": 45.45,
       "currency": "USD",
       "name": "CRISPR Therapeutics AG"
+    },
+    "IONQ": {
+      "price": 31.05,
+      "currency": "USD",
+      "name": "IonQ, Inc."
+    },
+    "LXEO": {
+      "price": 3.52,
+      "currency": "USD",
+      "name": "Lexeo Therapeutics, Inc."
+    },
+    "QUBT": {
+      "price": 5.49,
+      "currency": "USD",
+      "name": "Quantum Computing Inc."
     },
     "NBIS": {
       "price": 92.535,
@@ -77,77 +117,82 @@
       "name": "NervGen Pharma Corp."
     },
     "VUSA": {
-      "price": 105.19,
+      "price": 105.295,
       "currency": "GBP",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "VWCE": {
-      "price": 166.38,
+      "price": 166.54,
       "currency": "EUR",
       "name": "Vanguard FTSE All-World U.ETF R"
     },
     "VUAA": {
-      "price": 140.16,
+      "price": 140.32,
       "currency": "USD",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.572,
+      "price": 8.58,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
     "EUNY": {
-      "price": 16.052,
+      "price": 15.99,
       "currency": "EUR",
       "name": "iShsV-EM Dividend UCITS ETF   R"
     },
     "FUSA": {
-      "price": 14.734,
+      "price": 14.754,
       "currency": "EUR",
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 118.3,
+      "price": 118.2,
       "currency": "EUR",
       "name": "VINCI"
     },
     "ACS": {
-      "price": 83.9,
+      "price": 84.0,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
     "FORTUM": {
-      "price": 22.29,
+      "price": 22.25,
       "currency": "EUR",
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 15.87,
+      "price": 15.83,
       "currency": "EUR",
       "name": "OVH"
     },
+    "AV": {
+      "price": 758.6,
+      "currency": "GBp",
+      "name": "AVIVA PLC ORD 32 17/19P"
+    },
     "BATS": {
-      "price": 4582.0,
+      "price": 4587.0,
       "currency": "GBp",
       "name": "BRITISH AMERICAN TOBACCO PLC OR"
     },
     "LGEN": {
-      "price": 304.1,
+      "price": 304.15,
       "currency": "GBp",
       "name": "LEGAL & GENERAL GROUP PLC ORD 2"
     },
     "TW.": {
-      "price": 71.716,
+      "price": 71.64,
       "currency": "GBp",
       "name": "TAYLOR WIMPEY PLC ORD 1P"
     },
     "DGE": {
-      "price": 2010.0,
+      "price": 2013.0,
       "currency": "GBp",
       "name": "DIAGEO PLC ORD 28 101/108P"
     },
     "LLOY": {
-      "price": 94.555,
+      "price": 94.58,
       "currency": "GBp",
       "name": "LLOYDS BANKING GROUP PLC ORD 10"
     },
@@ -157,17 +202,17 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3796.5,
+      "price": 3800.6,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 45.405,
+      "price": 45.54,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
     "IES": {
-      "price": 5.724,
+      "price": 5.728,
       "currency": "EUR",
       "name": "INTESA SANPAOLO"
     },
@@ -270,6 +315,398 @@
     "HRK": 7.5345
   },
   "div_history": {
+    "AGNC": [
+      {
+        "date": "2023-12-28",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-01-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-02-28",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-03-27",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-04-29",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-05-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-06-28",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-07-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-08-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-09-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-10-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-11-29",
+        "amount": 0.12
+      },
+      {
+        "date": "2024-12-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-01-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-02-28",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-03-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-04-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-05-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-06-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-07-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-08-29",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-09-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-10-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-11-28",
+        "amount": 0.12
+      },
+      {
+        "date": "2025-12-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-01-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-02-27",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-03-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-04-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-05-29",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-06-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-07-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-08-31",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-09-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-10-30",
+        "amount": 0.12
+      },
+      {
+        "date": "2026-11-30",
+        "amount": 0.12
+      }
+    ],
+    "O": [
+      {
+        "date": "2023-12-29",
+        "amount": 0.257
+      },
+      {
+        "date": "2024-01-31",
+        "amount": 0.257
+      },
+      {
+        "date": "2024-02-29",
+        "amount": 0.257
+      },
+      {
+        "date": "2024-03-28",
+        "amount": 0.257
+      },
+      {
+        "date": "2024-04-30",
+        "amount": 0.257
+      },
+      {
+        "date": "2024-06-03",
+        "amount": 0.263
+      },
+      {
+        "date": "2024-07-01",
+        "amount": 0.263
+      },
+      {
+        "date": "2024-08-01",
+        "amount": 0.263
+      },
+      {
+        "date": "2024-09-03",
+        "amount": 0.263
+      },
+      {
+        "date": "2024-10-01",
+        "amount": 0.264
+      },
+      {
+        "date": "2024-11-01",
+        "amount": 0.264
+      },
+      {
+        "date": "2024-12-02",
+        "amount": 0.264
+      },
+      {
+        "date": "2025-01-02",
+        "amount": 0.264
+      },
+      {
+        "date": "2025-02-03",
+        "amount": 0.264
+      },
+      {
+        "date": "2025-03-03",
+        "amount": 0.268
+      },
+      {
+        "date": "2025-04-01",
+        "amount": 0.269
+      },
+      {
+        "date": "2025-05-01",
+        "amount": 0.269
+      },
+      {
+        "date": "2025-06-02",
+        "amount": 0.269
+      },
+      {
+        "date": "2025-07-01",
+        "amount": 0.269
+      },
+      {
+        "date": "2025-08-01",
+        "amount": 0.269
+      },
+      {
+        "date": "2025-09-02",
+        "amount": 0.269
+      },
+      {
+        "date": "2025-10-01",
+        "amount": 0.27
+      },
+      {
+        "date": "2025-10-31",
+        "amount": 0.27
+      },
+      {
+        "date": "2025-11-28",
+        "amount": 0.27
+      },
+      {
+        "date": "2025-12-31",
+        "amount": 0.27
+      },
+      {
+        "date": "2026-01-30",
+        "amount": 0.27
+      },
+      {
+        "date": "2026-02-27",
+        "amount": 0.27
+      },
+      {
+        "date": "2026-03-31",
+        "amount": 0.271
+      },
+      {
+        "date": "2026-04-30",
+        "amount": 0.271
+      },
+      {
+        "date": "2026-05-29",
+        "amount": 0.271
+      },
+      {
+        "date": "2026-06-30",
+        "amount": 0.271
+      },
+      {
+        "date": "2026-07-31",
+        "amount": 0.271
+      },
+      {
+        "date": "2026-08-31",
+        "amount": 0.271
+      },
+      {
+        "date": "2026-09-30",
+        "amount": 0.272
+      },
+      {
+        "date": "2026-10-30",
+        "amount": 0.272
+      },
+      {
+        "date": "2026-11-30",
+        "amount": 0.274
+      }
+    ],
+    "MSFT": [
+      {
+        "date": "2024-02-14",
+        "amount": 0.75
+      },
+      {
+        "date": "2024-05-15",
+        "amount": 0.75
+      },
+      {
+        "date": "2024-08-15",
+        "amount": 0.75
+      },
+      {
+        "date": "2024-11-21",
+        "amount": 0.83
+      },
+      {
+        "date": "2025-02-20",
+        "amount": 0.83
+      },
+      {
+        "date": "2025-05-15",
+        "amount": 0.83
+      },
+      {
+        "date": "2025-08-21",
+        "amount": 0.83
+      },
+      {
+        "date": "2025-11-20",
+        "amount": 0.91
+      },
+      {
+        "date": "2026-02-19",
+        "amount": 0.91
+      },
+      {
+        "date": "2026-05-21",
+        "amount": 0.91
+      },
+      {
+        "date": "2026-08-20",
+        "amount": 0.91
+      },
+      {
+        "date": "2026-11-19",
+        "amount": 0.98
+      }
+    ],
+    "NVDA": [
+      {
+        "date": "2024-03-05",
+        "amount": 0.004
+      },
+      {
+        "date": "2024-06-11",
+        "amount": 0.01
+      },
+      {
+        "date": "2024-09-12",
+        "amount": 0.01
+      },
+      {
+        "date": "2024-12-05",
+        "amount": 0.01
+      },
+      {
+        "date": "2025-03-12",
+        "amount": 0.01
+      },
+      {
+        "date": "2025-06-11",
+        "amount": 0.01
+      },
+      {
+        "date": "2025-09-11",
+        "amount": 0.01
+      },
+      {
+        "date": "2025-12-04",
+        "amount": 0.01
+      },
+      {
+        "date": "2026-03-11",
+        "amount": 0.01
+      },
+      {
+        "date": "2026-06-04",
+        "amount": 0.25
+      },
+      {
+        "date": "2026-09-10",
+        "amount": 0.25
+      },
+      {
+        "date": "2026-12-02",
+        "amount": 0.25
+      }
+    ],
     "D": [
       {
         "date": "2024-02-29",
@@ -536,6 +973,108 @@
         "amount": 0.74
       }
     ],
+    "AV": [
+      {
+        "date": "2024-04-11",
+        "amount": 22.300001
+      },
+      {
+        "date": "2024-09-05",
+        "amount": 11.900001
+      },
+      {
+        "date": "2025-04-10",
+        "amount": 23.800001
+      },
+      {
+        "date": "2025-08-28",
+        "amount": 13.099999
+      },
+      {
+        "date": "2026-03-26",
+        "amount": 26.199999
+      },
+      {
+        "date": "2026-09-03",
+        "amount": 14.0
+      }
+    ],
+    "BATS": [
+      {
+        "date": "2023-12-21",
+        "amount": 57.72
+      },
+      {
+        "date": "2024-03-21",
+        "amount": 58.88
+      },
+      {
+        "date": "2024-06-27",
+        "amount": 58.88
+      },
+      {
+        "date": "2024-09-26",
+        "amount": 58.88
+      },
+      {
+        "date": "2024-12-19",
+        "amount": 58.88
+      },
+      {
+        "date": "2025-03-27",
+        "amount": 60.06
+      },
+      {
+        "date": "2025-06-26",
+        "amount": 60.06
+      },
+      {
+        "date": "2025-10-02",
+        "amount": 60.06
+      },
+      {
+        "date": "2025-12-29",
+        "amount": 60.06
+      },
+      {
+        "date": "2026-03-26",
+        "amount": 61.260002
+      },
+      {
+        "date": "2026-07-09",
+        "amount": 61.260002
+      },
+      {
+        "date": "2026-10-01",
+        "amount": 61.260002
+      }
+    ],
+    "LGEN": [
+      {
+        "date": "2024-04-25",
+        "amount": 14.63
+      },
+      {
+        "date": "2024-08-22",
+        "amount": 6.0
+      },
+      {
+        "date": "2025-04-24",
+        "amount": 15.360001
+      },
+      {
+        "date": "2025-08-21",
+        "amount": 6.12
+      },
+      {
+        "date": "2026-04-23",
+        "amount": 15.67
+      },
+      {
+        "date": "2026-08-20",
+        "amount": 6.24
+      }
+    ],
     "TW.": [
       {
         "date": "2024-03-28",
@@ -581,11 +1120,37 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.3296
+        "amount": 15.3334
       },
       {
         "date": "2026-10-15",
         "amount": 22.75
+      }
+    ],
+    "LLOY": [
+      {
+        "date": "2024-04-11",
+        "amount": 1.84
+      },
+      {
+        "date": "2024-08-01",
+        "amount": 1.06
+      },
+      {
+        "date": "2025-04-10",
+        "amount": 2.11
+      },
+      {
+        "date": "2025-07-31",
+        "amount": 1.22
+      },
+      {
+        "date": "2026-04-09",
+        "amount": 2.43
+      },
+      {
+        "date": "2026-08-06",
+        "amount": 1.5799999
       }
     ],
     "IES": [
