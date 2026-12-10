@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:46:46Z",
+  "updated": "2026-12-10T13:02:29Z",
   "prices": {
     "AGNC": {
       "price": 7.78,
@@ -117,62 +117,62 @@
       "name": "NervGen Pharma Corp."
     },
     "VUSA": {
-      "price": 105.228,
+      "price": 105.235,
       "currency": "GBP",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "VWCE": {
-      "price": 166.3,
+      "price": 166.4,
       "currency": "EUR",
       "name": "Vanguard FTSE All-World U.ETF R"
     },
     "VUAA": {
-      "price": 139.84,
+      "price": 139.871,
       "currency": "USD",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.542,
+      "price": 8.531,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
     "EUNY": {
-      "price": 15.996,
+      "price": 15.988,
       "currency": "EUR",
       "name": "iShsV-EM Dividend UCITS ETF   R"
     },
     "FUSA": {
-      "price": 14.722,
+      "price": 14.732,
       "currency": "EUR",
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 119.0,
+      "price": 119.15,
       "currency": "EUR",
       "name": "VINCI"
     },
     "ACS": {
-      "price": 86.35,
+      "price": 85.85,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
     "FORTUM": {
-      "price": 22.76,
+      "price": 22.72,
       "currency": "EUR",
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 15.67,
+      "price": 15.64,
       "currency": "EUR",
       "name": "OVH"
     },
     "AV": {
-      "price": 756.6,
+      "price": 755.6,
       "currency": "GBp",
       "name": "AVIVA PLC ORD 32 17/19P"
     },
     "BATS": {
-      "price": 4552.0,
+      "price": 4549.0,
       "currency": "GBp",
       "name": "BRITISH AMERICAN TOBACCO PLC OR"
     },
@@ -182,17 +182,17 @@
       "name": "LEGAL & GENERAL GROUP PLC ORD 2"
     },
     "TW.": {
-      "price": 70.7,
+      "price": 70.76,
       "currency": "GBp",
       "name": "TAYLOR WIMPEY PLC ORD 1P"
     },
     "DGE": {
-      "price": 2007.48,
+      "price": 2006.0,
       "currency": "GBp",
       "name": "DIAGEO PLC ORD 28 101/108P"
     },
     "LLOY": {
-      "price": 94.2,
+      "price": 94.22,
       "currency": "GBp",
       "name": "LLOYDS BANKING GROUP PLC ORD 10"
     },
@@ -202,17 +202,17 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3805.3,
+      "price": 3798.6,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 45.72,
+      "price": 45.67,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
     "IES": {
-      "price": 5.727,
+      "price": 5.73,
       "currency": "EUR",
       "name": "INTESA SANPAOLO"
     },
@@ -1120,7 +1120,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.360399
+        "amount": 15.3724
       },
       {
         "date": "2026-10-15",
