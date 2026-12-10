@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-10T19:02:32Z",
+  "updated": "2026-12-10T19:16:54Z",
   "prices": {
     "AGNC": {
-      "price": 7.935,
+      "price": 8.005,
       "currency": "USD",
       "name": "AGNC Investment Corp."
     },
     "O": {
-      "price": 58.805,
+      "price": 58.875,
       "currency": "USD",
       "name": "Realty Income Corporation"
     },
     "AMZN": {
-      "price": 250.08,
+      "price": 249.63,
       "currency": "USD",
       "name": "Amazon.com, Inc."
     },
     "MSFT": {
-      "price": 443.58,
+      "price": 442.68,
       "currency": "USD",
       "name": "Microsoft Corporation"
     },
     "NVDA": {
-      "price": 126.38,
+      "price": 126.13,
       "currency": "USD",
       "name": "NVIDIA Corporation"
     },
     "CRSP": {
-      "price": 44.86,
+      "price": 44.565,
       "currency": "USD",
       "name": "CRISPR Therapeutics AG"
     },
     "IONQ": {
-      "price": 30.39,
+      "price": 30.429,
       "currency": "USD",
       "name": "IonQ, Inc."
     },
@@ -42,27 +42,27 @@
       "name": "Lexeo Therapeutics, Inc."
     },
     "QUBT": {
-      "price": 5.62,
+      "price": 5.63,
       "currency": "USD",
       "name": "Quantum Computing Inc."
     },
     "NBIS": {
-      "price": 89.69,
+      "price": 89.955,
       "currency": "USD",
       "name": "Nebius Group N.V."
     },
     "LCTX": {
-      "price": 0.7807,
+      "price": 0.775,
       "currency": "USD",
       "name": "Lineage Cell Therapeutics, Inc."
     },
     "DOCN": {
-      "price": 75.31,
+      "price": 75.77,
       "currency": "USD",
       "name": "DigitalOcean Holdings, Inc."
     },
     "D": {
-      "price": 65.86,
+      "price": 65.785,
       "currency": "USD",
       "name": "Dominion Energy, Inc."
     },
@@ -72,22 +72,22 @@
       "name": "QuantumScape Corporation"
     },
     "SMR": {
-      "price": 2.795,
+      "price": 2.82,
       "currency": "USD",
       "name": "NuScale Power Corporation"
     },
     "GOOG": {
-      "price": 268.458,
+      "price": 268.295,
       "currency": "USD",
       "name": "Alphabet Inc."
     },
     "RKLB": {
-      "price": 56.715,
+      "price": 56.607,
       "currency": "USD",
       "name": "Rocket Lab Corporation"
     },
     "ANT": {
-      "price": 116.32,
+      "price": 116.14,
       "currency": "USD",
       "name": "Anthropic, PBC"
     },
@@ -97,12 +97,12 @@
       "name": "Imunon, Inc."
     },
     "GFUZ": {
-      "price": 4.046,
+      "price": 4.01,
       "currency": "USD",
       "name": "General Fusion Group Ltd."
     },
     "BRK.B": {
-      "price": 564.61,
+      "price": 563.839,
       "currency": "USD",
       "name": "Berkshire Hathaway Inc. New"
     },
@@ -112,7 +112,7 @@
       "name": "PINNACLE SILVER AND GOLD CORP"
     },
     "NGEN": {
-      "price": 2.14,
+      "price": 2.095,
       "currency": "USD",
       "name": "NervGen Pharma Corp."
     },
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3741.5,
+      "price": 3728.3,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 44.25,
+      "price": 43.97,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1120,7 +1120,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.4714
+        "amount": 15.4756
       },
       {
         "date": "2026-10-15",
