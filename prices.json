@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:31:56Z",
+  "updated": "2026-12-12T03:46:55Z",
   "prices": {
     "AGNC": {
       "price": 8.04,
@@ -132,7 +132,7 @@
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.337,
+      "price": 8.345,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3753.4,
+      "price": 3743.7,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 43.885,
+      "price": 43.682,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
