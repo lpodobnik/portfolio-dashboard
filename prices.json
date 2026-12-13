@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:02:21Z",
+  "updated": "2026-12-13T18:16:49Z",
   "prices": {
     "AGNC": {
       "price": 8.04,
@@ -132,7 +132,7 @@
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.345,
+      "price": 8.337,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
