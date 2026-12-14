@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:02:27Z",
+  "updated": "2026-12-14T21:16:51Z",
   "prices": {
     "AGNC": {
       "price": 8.05,
@@ -7,7 +7,7 @@
       "name": "AGNC Investment Corp."
     },
     "O": {
-      "price": 59.15,
+      "price": 59.14,
       "currency": "USD",
       "name": "Realty Income Corporation"
     },
@@ -27,17 +27,17 @@
       "name": "NVIDIA Corporation"
     },
     "CRSP": {
-      "price": 39.42,
+      "price": 39.43,
       "currency": "USD",
       "name": "CRISPR Therapeutics AG"
     },
     "IONQ": {
-      "price": 28.41,
+      "price": 28.4,
       "currency": "USD",
       "name": "IonQ, Inc."
     },
     "LXEO": {
-      "price": 3.115,
+      "price": 3.12,
       "currency": "USD",
       "name": "Lexeo Therapeutics, Inc."
     },
@@ -47,22 +47,22 @@
       "name": "Quantum Computing Inc."
     },
     "NBIS": {
-      "price": 84.35,
+      "price": 84.4,
       "currency": "USD",
       "name": "Nebius Group N.V."
     },
     "LCTX": {
-      "price": 0.7986,
+      "price": 0.7876,
       "currency": "USD",
       "name": "Lineage Cell Therapeutics, Inc."
     },
     "DOCN": {
-      "price": 75.505,
+      "price": 75.55,
       "currency": "USD",
       "name": "DigitalOcean Holdings, Inc."
     },
     "D": {
-      "price": 63.675,
+      "price": 63.65,
       "currency": "USD",
       "name": "Dominion Energy, Inc."
     },
@@ -72,7 +72,7 @@
       "name": "QuantumScape Corporation"
     },
     "SMR": {
-      "price": 2.79,
+      "price": 2.78,
       "currency": "USD",
       "name": "NuScale Power Corporation"
     },
@@ -92,7 +92,7 @@
       "name": "Anthropic, PBC"
     },
     "IMNN": {
-      "price": 0.3,
+      "price": 0.305,
       "currency": "USD",
       "name": "Imunon, Inc."
     },
@@ -102,7 +102,7 @@
       "name": "General Fusion Group Ltd."
     },
     "BRK.B": {
-      "price": 561.43,
+      "price": 561.38,
       "currency": "USD",
       "name": "Berkshire Hathaway Inc. New"
     },
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3688.4,
+      "price": 3683.6,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 42.095,
+      "price": 41.975,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1127,7 +1127,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.573
+        "amount": 15.571001
       },
       {
         "date": "2026-10-15",
