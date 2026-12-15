@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:16:45Z",
+  "updated": "2026-12-15T21:32:09Z",
   "prices": {
     "AGNC": {
       "price": 7.85,
@@ -102,7 +102,7 @@
       "name": "General Fusion Group Ltd."
     },
     "BRK.B": {
-      "price": 554.48,
+      "price": 554.25,
       "currency": "USD",
       "name": "Berkshire Hathaway Inc. New"
     },
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3726.6,
+      "price": 3730.3,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 43.025,
+      "price": 43.04,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1119,7 +1119,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.5662
+        "amount": 15.5648
       },
       {
         "date": "2026-10-15",
