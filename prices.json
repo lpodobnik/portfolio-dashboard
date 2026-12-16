@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:02:30Z",
+  "updated": "2026-12-16T11:16:47Z",
   "prices": {
     "AGNC": {
       "price": 7.85,
@@ -117,7 +117,7 @@
       "name": "NervGen Pharma Corp."
     },
     "VUSA": {
-      "price": 102.995,
+      "price": 103.015,
       "currency": "GBP",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
@@ -147,52 +147,52 @@
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 116.6,
+      "price": 116.65,
       "currency": "EUR",
       "name": "VINCI"
     },
     "ACS": {
-      "price": 83.8,
+      "price": 83.85,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
     "FORTUM": {
-      "price": 21.59,
+      "price": 21.61,
       "currency": "EUR",
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 15.94,
+      "price": 15.92,
       "currency": "EUR",
       "name": "OVH"
     },
     "AV": {
-      "price": 722.0,
+      "price": 723.16,
       "currency": "GBp",
       "name": "AVIVA PLC ORD 32 17/19P"
     },
     "BATS": {
-      "price": 4473.0,
+      "price": 4471.0,
       "currency": "GBp",
       "name": "BRITISH AMERICAN TOBACCO PLC OR"
     },
     "LGEN": {
-      "price": 289.7,
+      "price": 289.9,
       "currency": "GBp",
       "name": "LEGAL & GENERAL GROUP PLC ORD 2"
     },
     "TW.": {
-      "price": 70.9,
+      "price": 70.96,
       "currency": "GBp",
       "name": "TAYLOR WIMPEY PLC ORD 1P"
     },
     "DGE": {
-      "price": 1968.75,
+      "price": 1970.5,
       "currency": "GBp",
       "name": "DIAGEO PLC ORD 28 101/108P"
     },
     "LLOY": {
-      "price": 87.62,
+      "price": 87.66,
       "currency": "GBp",
       "name": "LLOYDS BANKING GROUP PLC ORD 10"
     },
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3670.2,
+      "price": 3670.0,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 42.005,
+      "price": 42.05,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1119,7 +1119,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.6696
+        "amount": 15.6714
       },
       {
         "date": "2026-10-15",
