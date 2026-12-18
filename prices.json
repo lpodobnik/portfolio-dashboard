@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:02:28Z",
+  "updated": "2026-12-18T21:16:45Z",
   "prices": {
     "AGNC": {
       "price": 7.94,
@@ -7,7 +7,7 @@
       "name": "AGNC Investment Corp."
     },
     "O": {
-      "price": 58.203,
+      "price": 58.14,
       "currency": "USD",
       "name": "Realty Income Corporation"
     },
@@ -17,7 +17,7 @@
       "name": "Amazon.com, Inc."
     },
     "MSFT": {
-      "price": 452.74,
+      "price": 452.15,
       "currency": "USD",
       "name": "Microsoft Corporation"
     },
@@ -27,12 +27,12 @@
       "name": "NVIDIA Corporation"
     },
     "CRSP": {
-      "price": 41.19,
+      "price": 41.2,
       "currency": "USD",
       "name": "CRISPR Therapeutics AG"
     },
     "IONQ": {
-      "price": 36.785,
+      "price": 36.72,
       "currency": "USD",
       "name": "IonQ, Inc."
     },
@@ -42,7 +42,7 @@
       "name": "Lexeo Therapeutics, Inc."
     },
     "QUBT": {
-      "price": 6.175,
+      "price": 6.18,
       "currency": "USD",
       "name": "Quantum Computing Inc."
     },
@@ -52,17 +52,17 @@
       "name": "Nebius Group N.V."
     },
     "LCTX": {
-      "price": 0.7895,
+      "price": 0.7875,
       "currency": "USD",
       "name": "Lineage Cell Therapeutics, Inc."
     },
     "DOCN": {
-      "price": 86.945,
+      "price": 86.9,
       "currency": "USD",
       "name": "DigitalOcean Holdings, Inc."
     },
     "D": {
-      "price": 65.355,
+      "price": 65.38,
       "currency": "USD",
       "name": "Dominion Energy, Inc."
     },
@@ -72,12 +72,12 @@
       "name": "QuantumScape Corporation"
     },
     "SMR": {
-      "price": 3.095,
+      "price": 3.1,
       "currency": "USD",
       "name": "NuScale Power Corporation"
     },
     "GOOG": {
-      "price": 278.76,
+      "price": 278.61,
       "currency": "USD",
       "name": "Alphabet Inc."
     },
@@ -97,12 +97,12 @@
       "name": "Imunon, Inc."
     },
     "GFUZ": {
-      "price": 4.09,
+      "price": 4.115,
       "currency": "USD",
       "name": "General Fusion Group Ltd."
     },
     "BRK.B": {
-      "price": 575.88,
+      "price": 576.17,
       "currency": "USD",
       "name": "Berkshire Hathaway Inc. New"
     },
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3669.2,
+      "price": 3671.2,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 42.945,
+      "price": 42.965,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1127,7 +1127,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.663
+        "amount": 15.655201
       },
       {
         "date": "2026-10-15",
