@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:46:55Z",
+  "updated": "2026-12-22T08:02:15Z",
   "prices": {
     "AGNC": {
       "price": 8.15,
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3618.1,
+      "price": 3612.3,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 41.64,
+      "price": 41.445,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1008,10 +1008,6 @@
     ],
     "BATS": [
       {
-        "date": "2023-12-21",
-        "amount": 57.72
-      },
-      {
         "date": "2024-03-21",
         "amount": 58.88
       },
@@ -1127,7 +1123,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.690201
+        "amount": 15.676399
       },
       {
         "date": "2026-10-15",
