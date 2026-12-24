@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:16:51Z",
+  "updated": "2026-12-24T09:32:12Z",
   "prices": {
     "AGNC": {
       "price": 8.11,
@@ -117,7 +117,7 @@
       "name": "NervGen Pharma Corp."
     },
     "VUSA": {
-      "price": 109.75,
+      "price": 109.72,
       "currency": "GBP",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
@@ -132,7 +132,7 @@
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.669,
+      "price": 8.67,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
@@ -147,12 +147,12 @@
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 116.2,
+      "price": 116.25,
       "currency": "EUR",
       "name": "VINCI"
     },
     "ACS": {
-      "price": 88.25,
+      "price": 88.1,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
@@ -162,37 +162,37 @@
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 17.48,
+      "price": 17.47,
       "currency": "EUR",
       "name": "OVH"
     },
     "AV": {
-      "price": 767.6,
+      "price": 766.6,
       "currency": "GBp",
       "name": "AVIVA PLC ORD 32 17/19P"
     },
     "BATS": {
-      "price": 4533.0,
+      "price": 4535.0,
       "currency": "GBp",
       "name": "BRITISH AMERICAN TOBACCO PLC OR"
     },
     "LGEN": {
-      "price": 305.244,
+      "price": 305.615,
       "currency": "GBp",
       "name": "LEGAL & GENERAL GROUP PLC ORD 2"
     },
     "TW.": {
-      "price": 72.18,
+      "price": 72.2,
       "currency": "GBp",
       "name": "TAYLOR WIMPEY PLC ORD 1P"
     },
     "DGE": {
-      "price": 1913.5,
+      "price": 1913.1,
       "currency": "GBp",
       "name": "DIAGEO PLC ORD 28 101/108P"
     },
     "LLOY": {
-      "price": 94.92,
+      "price": 94.76,
       "currency": "GBp",
       "name": "LLOYDS BANKING GROUP PLC ORD 10"
     },
@@ -202,7 +202,7 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3675.1,
+      "price": 3675.6,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
@@ -1127,7 +1127,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.672601
+        "amount": 15.6736
       },
       {
         "date": "2026-10-15",
