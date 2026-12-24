@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:47:02Z",
+  "updated": "2026-12-24T19:02:40Z",
   "prices": {
     "AGNC": {
       "price": 8.24,
@@ -7,7 +7,7 @@
       "name": "AGNC Investment Corp."
     },
     "O": {
-      "price": 59.905,
+      "price": 59.93,
       "currency": "USD",
       "name": "Realty Income Corporation"
     },
@@ -52,7 +52,7 @@
       "name": "Nebius Group N.V."
     },
     "LCTX": {
-      "price": 0.7898,
+      "price": 0.7903,
       "currency": "USD",
       "name": "Lineage Cell Therapeutics, Inc."
     },
@@ -1127,7 +1127,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.6258
+        "amount": 15.626801
       },
       {
         "date": "2026-10-15",
