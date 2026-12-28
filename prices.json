@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:20:21Z",
+  "updated": "2026-12-28T13:35:28Z",
   "prices": {
     "AGNC": {
       "price": 8.24,
@@ -147,17 +147,17 @@
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 116.55,
+      "price": 116.45,
       "currency": "EUR",
       "name": "VINCI"
     },
     "ACS": {
-      "price": 87.8,
+      "price": 87.85,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
     "FORTUM": {
-      "price": 22.68,
+      "price": 22.7,
       "currency": "EUR",
       "name": "Fortum Corporation"
     },
@@ -202,89 +202,19 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3604.4,
+      "price": 3598.4,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 41.83,
+      "price": 41.8,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
     "IES": {
-      "price": 5.796,
+      "price": 5.794,
       "currency": "EUR",
       "name": "INTESA SANPAOLO"
-    },
-    "HT-RA": {
-      "price": 39.2,
-      "currency": "EUR",
-      "name": "HT-RA"
-    },
-    "HT-R-A": {
-      "price": 39.2,
-      "currency": "EUR",
-      "name": "HT-R-A"
-    },
-    "IG-R-A": {
-      "price": 64.2,
-      "currency": "EUR",
-      "name": "IG-R-A"
-    },
-    "TOK-R-A": {
-      "price": 16.0,
-      "currency": "EUR",
-      "name": "TOK-R-A"
-    },
-    "BSQR": {
-      "price": 27.8,
-      "currency": "EUR",
-      "name": "BSQR"
-    },
-    "DLKV-R-A": {
-      "price": 14.0,
-      "currency": "EUR",
-      "name": "DLKV-R-A"
-    },
-    "KODT-R-A": {
-      "price": 4910.0,
-      "currency": "EUR",
-      "name": "KODT-R-A"
-    },
-    "KOEI-R-A": {
-      "price": 1146.0,
-      "currency": "EUR",
-      "name": "KOEI-R-A"
-    },
-    "JNAF-R-A": {
-      "price": 770.0,
-      "currency": "EUR",
-      "name": "JNAF-R-A"
-    },
-    "ERNT-R-A": {
-      "price": 229.0,
-      "currency": "EUR",
-      "name": "ERNT-R-A"
-    },
-    "INA-R-A": {
-      "price": 520.0,
-      "currency": "EUR",
-      "name": "INA-R-A"
-    },
-    "ADPL-R-A": {
-      "price": 19.5,
-      "currency": "EUR",
-      "name": "ADPL-R-A"
-    },
-    "PODR-R-A": {
-      "price": 152.0,
-      "currency": "EUR",
-      "name": "PODR-R-A"
-    },
-    "ZABA-R-A": {
-      "price": 23.1,
-      "currency": "EUR",
-      "name": "ZABA-R-A"
     }
   },
   "fx": {
@@ -1099,7 +1029,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.644401
+        "amount": 15.6462
       },
       {
         "date": "2026-10-15",
