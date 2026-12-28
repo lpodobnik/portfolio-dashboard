@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:35:31Z",
+  "updated": "2026-12-28T11:50:19Z",
   "prices": {
     "AGNC": {
       "price": 8.24,
@@ -122,7 +122,7 @@
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "VWCE": {
-      "price": 171.1,
+      "price": 171.22,
       "currency": "EUR",
       "name": "Vanguard FTSE All-World U.ETF R"
     },
@@ -142,27 +142,27 @@
       "name": "iShsV-EM Dividend UCITS ETF   R"
     },
     "FUSA": {
-      "price": 15.124,
+      "price": 15.122,
       "currency": "EUR",
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 116.45,
+      "price": 116.4,
       "currency": "EUR",
       "name": "VINCI"
     },
     "ACS": {
-      "price": 87.75,
+      "price": 87.8,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
     "FORTUM": {
-      "price": 22.68,
+      "price": 22.69,
       "currency": "EUR",
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 17.54,
+      "price": 17.57,
       "currency": "EUR",
       "name": "OVH"
     },
@@ -202,17 +202,17 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3612.7,
+      "price": 3611.4,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 42.015,
+      "price": 41.995,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
     "IES": {
-      "price": 5.805,
+      "price": 5.797,
       "currency": "EUR",
       "name": "INTESA SANPAOLO"
     },
@@ -1099,7 +1099,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.661401
+        "amount": 15.663199
       },
       {
         "date": "2026-10-15",
