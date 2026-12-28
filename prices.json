@@ -1,63 +1,63 @@
 {
-  "updated": "2026-12-28T14:35:32Z",
+  "updated": "2026-12-28T14:50:13Z",
   "prices": {
     "AGNC": {
-      "price": 8.215,
+      "price": 8.21,
       "currency": "USD",
       "name": "AGNC Investment Corp."
     },
     "O": {
-      "price": 59.96,
+      "price": 60.14,
       "currency": "USD",
       "name": "Realty Income Corporation"
     },
     "AMZN": {
-      "price": 272.629,
+      "price": 272.97,
       "currency": "USD",
       "name": "Amazon.com, Inc."
     },
     "MSFT": {
-      "price": 466.005,
+      "price": 462.78,
       "currency": "USD",
       "name": "Microsoft Corporation"
     },
     "NVDA": {
-      "price": 138.6,
+      "price": 138.45,
       "currency": "USD",
       "name": "NVIDIA Corporation"
     },
     "CRSP": {
-      "price": 39.86,
+      "price": 39.645,
       "currency": "USD",
       "name": "CRISPR Therapeutics AG"
     },
     "IONQ": {
-      "price": 30.32,
+      "price": 29.47,
       "currency": "USD",
       "name": "IonQ, Inc."
     },
     "LXEO": {
-      "price": 3.215,
+      "price": 3.164,
       "currency": "USD",
       "name": "Lexeo Therapeutics, Inc."
     },
     "QUBT": {
-      "price": 5.395,
+      "price": 5.29,
       "currency": "USD",
       "name": "Quantum Computing Inc."
     },
     "NBIS": {
-      "price": 91.475,
+      "price": 91.53,
       "currency": "USD",
       "name": "Nebius Group N.V."
     },
     "LCTX": {
-      "price": 0.7903,
+      "price": 0.7869,
       "currency": "USD",
       "name": "Lineage Cell Therapeutics, Inc."
     },
     "DOCN": {
-      "price": 80.59,
+      "price": 81.585,
       "currency": "USD",
       "name": "DigitalOcean Holdings, Inc."
     },
@@ -67,7 +67,7 @@
       "name": "Dominion Energy, Inc."
     },
     "QS": {
-      "price": 2.53,
+      "price": 2.525,
       "currency": "USD",
       "name": "QuantumScape Corporation"
     },
@@ -77,32 +77,32 @@
       "name": "NuScale Power Corporation"
     },
     "GOOG": {
-      "price": 285.071,
+      "price": 284.0,
       "currency": "USD",
       "name": "Alphabet Inc."
     },
     "RKLB": {
-      "price": 54.418,
+      "price": 54.35,
       "currency": "USD",
       "name": "Rocket Lab Corporation"
     },
     "ANT": {
-      "price": 155.665,
+      "price": 154.58,
       "currency": "USD",
       "name": "Anthropic, PBC"
     },
     "IMNN": {
-      "price": 0.306,
+      "price": 0.288,
       "currency": "USD",
       "name": "Imunon, Inc."
     },
     "GFUZ": {
-      "price": 4.99,
+      "price": 5.1,
       "currency": "USD",
       "name": "General Fusion Group Ltd."
     },
     "BRK.B": {
-      "price": 589.1,
+      "price": 590.645,
       "currency": "USD",
       "name": "Berkshire Hathaway Inc. New"
     },
@@ -112,7 +112,7 @@
       "name": "PINNACLE SILVER AND GOLD CORP"
     },
     "NGEN": {
-      "price": 2.17,
+      "price": 2.21,
       "currency": "USD",
       "name": "NervGen Pharma Corp."
     },
@@ -122,7 +122,7 @@
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "VWCE": {
-      "price": 171.42,
+      "price": 171.4,
       "currency": "EUR",
       "name": "Vanguard FTSE All-World U.ETF R"
     },
@@ -132,22 +132,22 @@
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.671,
+      "price": 8.687,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
     "EUNY": {
-      "price": 16.496,
+      "price": 16.466,
       "currency": "EUR",
       "name": "iShsV-EM Dividend UCITS ETF   R"
     },
     "FUSA": {
-      "price": 15.124,
+      "price": 15.132,
       "currency": "EUR",
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 116.5,
+      "price": 116.65,
       "currency": "EUR",
       "name": "VINCI"
     },
@@ -157,12 +157,12 @@
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
     "FORTUM": {
-      "price": 22.7,
+      "price": 22.75,
       "currency": "EUR",
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 17.71,
+      "price": 17.79,
       "currency": "EUR",
       "name": "OVH"
     },
@@ -202,17 +202,17 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3608.4,
+      "price": 3600.0,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 42.12,
+      "price": 41.945,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
     "IES": {
-      "price": 5.775,
+      "price": 5.788,
       "currency": "EUR",
       "name": "INTESA SANPAOLO"
     },
@@ -1099,7 +1099,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.6568
+        "amount": 15.6502
       },
       {
         "date": "2026-10-15",
