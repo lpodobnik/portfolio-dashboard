@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:35:28Z",
+  "updated": "2026-12-28T13:50:16Z",
   "prices": {
     "AGNC": {
       "price": 8.24,
@@ -122,7 +122,7 @@
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "VWCE": {
-      "price": 171.12,
+      "price": 171.2,
       "currency": "EUR",
       "name": "Vanguard FTSE All-World U.ETF R"
     },
@@ -132,7 +132,7 @@
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.689,
+      "price": 8.687,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
@@ -142,27 +142,27 @@
       "name": "iShsV-EM Dividend UCITS ETF   R"
     },
     "FUSA": {
-      "price": 15.118,
+      "price": 15.12,
       "currency": "EUR",
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 116.45,
+      "price": 116.5,
       "currency": "EUR",
       "name": "VINCI"
     },
     "ACS": {
-      "price": 87.85,
+      "price": 87.8,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
     "FORTUM": {
-      "price": 22.7,
+      "price": 22.69,
       "currency": "EUR",
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 17.74,
+      "price": 17.72,
       "currency": "EUR",
       "name": "OVH"
     },
@@ -202,19 +202,89 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3598.4,
+      "price": 3600.9,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 41.8,
+      "price": 41.87,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
     "IES": {
-      "price": 5.794,
+      "price": 5.793,
       "currency": "EUR",
       "name": "INTESA SANPAOLO"
+    },
+    "HT-RA": {
+      "price": 39.2,
+      "currency": "EUR",
+      "name": "HT-RA"
+    },
+    "HT-R-A": {
+      "price": 39.2,
+      "currency": "EUR",
+      "name": "HT-R-A"
+    },
+    "IG-R-A": {
+      "price": 64.2,
+      "currency": "EUR",
+      "name": "IG-R-A"
+    },
+    "TOK-R-A": {
+      "price": 16.0,
+      "currency": "EUR",
+      "name": "TOK-R-A"
+    },
+    "BSQR": {
+      "price": 27.8,
+      "currency": "EUR",
+      "name": "BSQR"
+    },
+    "DLKV-R-A": {
+      "price": 14.0,
+      "currency": "EUR",
+      "name": "DLKV-R-A"
+    },
+    "KODT-R-A": {
+      "price": 4910.0,
+      "currency": "EUR",
+      "name": "KODT-R-A"
+    },
+    "KOEI-R-A": {
+      "price": 1146.0,
+      "currency": "EUR",
+      "name": "KOEI-R-A"
+    },
+    "JNAF-R-A": {
+      "price": 770.0,
+      "currency": "EUR",
+      "name": "JNAF-R-A"
+    },
+    "ERNT-R-A": {
+      "price": 229.0,
+      "currency": "EUR",
+      "name": "ERNT-R-A"
+    },
+    "INA-R-A": {
+      "price": 520.0,
+      "currency": "EUR",
+      "name": "INA-R-A"
+    },
+    "ADPL-R-A": {
+      "price": 19.5,
+      "currency": "EUR",
+      "name": "ADPL-R-A"
+    },
+    "PODR-R-A": {
+      "price": 152.0,
+      "currency": "EUR",
+      "name": "PODR-R-A"
+    },
+    "ZABA-R-A": {
+      "price": 23.1,
+      "currency": "EUR",
+      "name": "ZABA-R-A"
     }
   },
   "fx": {
@@ -1029,7 +1099,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.6462
+        "amount": 15.6592
       },
       {
         "date": "2026-10-15",
