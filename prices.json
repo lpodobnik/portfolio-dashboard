@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:20:11Z",
+  "updated": "2026-12-28T21:35:32Z",
   "prices": {
     "AGNC": {
       "price": 8.13,
@@ -62,7 +62,7 @@
       "name": "DigitalOcean Holdings, Inc."
     },
     "D": {
-      "price": 67.2,
+      "price": 67.18,
       "currency": "USD",
       "name": "Dominion Energy, Inc."
     },
@@ -102,7 +102,7 @@
       "name": "General Fusion Group Ltd."
     },
     "BRK.B": {
-      "price": 589.25,
+      "price": 589.19,
       "currency": "USD",
       "name": "Berkshire Hathaway Inc. New"
     },
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3607.4,
+      "price": 3608.4,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 42.06,
+      "price": 42.105,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1099,7 +1099,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.6558
+        "amount": 15.656
       },
       {
         "date": "2026-10-15",
