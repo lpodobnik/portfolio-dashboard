@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:20:09Z",
+  "updated": "2026-12-29T12:35:31Z",
   "prices": {
     "AGNC": {
       "price": 8.13,
@@ -117,17 +117,17 @@
       "name": "NervGen Pharma Corp."
     },
     "VUSA": {
-      "price": 109.643,
+      "price": 109.715,
       "currency": "GBP",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "VWCE": {
-      "price": 171.82,
+      "price": 171.9,
       "currency": "EUR",
       "name": "Vanguard FTSE All-World U.ETF R"
     },
     "VUAA": {
-      "price": 143.62,
+      "price": 143.64,
       "currency": "USD",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
@@ -142,12 +142,12 @@
       "name": "iShsV-EM Dividend UCITS ETF   R"
     },
     "FUSA": {
-      "price": 15.12,
+      "price": 15.144,
       "currency": "EUR",
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 116.3,
+      "price": 116.45,
       "currency": "EUR",
       "name": "VINCI"
     },
@@ -157,42 +157,42 @@
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
     "FORTUM": {
-      "price": 22.69,
+      "price": 22.71,
       "currency": "EUR",
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 18.15,
+      "price": 18.44,
       "currency": "EUR",
       "name": "OVH"
     },
     "AV": {
-      "price": 769.664,
+      "price": 769.6,
       "currency": "GBp",
       "name": "AVIVA PLC ORD 32 17/19P"
     },
     "BATS": {
-      "price": 4523.948,
+      "price": 4533.0,
       "currency": "GBp",
       "name": "BRITISH AMERICAN TOBACCO PLC OR"
     },
     "LGEN": {
-      "price": 305.89,
+      "price": 305.8,
       "currency": "GBp",
       "name": "LEGAL & GENERAL GROUP PLC ORD 2"
     },
     "TW.": {
-      "price": 72.8,
+      "price": 72.78,
       "currency": "GBp",
       "name": "TAYLOR WIMPEY PLC ORD 1P"
     },
     "DGE": {
-      "price": 1909.5,
+      "price": 1914.0,
       "currency": "GBp",
       "name": "DIAGEO PLC ORD 28 101/108P"
     },
     "LLOY": {
-      "price": 94.9,
+      "price": 94.79,
       "currency": "GBp",
       "name": "LLOYDS BANKING GROUP PLC ORD 10"
     },
@@ -202,19 +202,89 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3603.1,
+      "price": 3602.4,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 42.67,
+      "price": 42.605,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
     "IES": {
-      "price": 5.798,
+      "price": 5.792,
       "currency": "EUR",
       "name": "INTESA SANPAOLO"
+    },
+    "HT-RA": {
+      "price": 39.1,
+      "currency": "EUR",
+      "name": "HT-RA"
+    },
+    "HT-R-A": {
+      "price": 39.1,
+      "currency": "EUR",
+      "name": "HT-R-A"
+    },
+    "IG-R-A": {
+      "price": 64.2,
+      "currency": "EUR",
+      "name": "IG-R-A"
+    },
+    "TOK-R-A": {
+      "price": 16.2,
+      "currency": "EUR",
+      "name": "TOK-R-A"
+    },
+    "BSQR": {
+      "price": 27.4,
+      "currency": "EUR",
+      "name": "BSQR"
+    },
+    "DLKV-R-A": {
+      "price": 14.0,
+      "currency": "EUR",
+      "name": "DLKV-R-A"
+    },
+    "KODT-R-A": {
+      "price": 4970.0,
+      "currency": "EUR",
+      "name": "KODT-R-A"
+    },
+    "KOEI-R-A": {
+      "price": 1150.0,
+      "currency": "EUR",
+      "name": "KOEI-R-A"
+    },
+    "JNAF-R-A": {
+      "price": 770.0,
+      "currency": "EUR",
+      "name": "JNAF-R-A"
+    },
+    "ERNT-R-A": {
+      "price": 232.0,
+      "currency": "EUR",
+      "name": "ERNT-R-A"
+    },
+    "INA-R-A": {
+      "price": 520.0,
+      "currency": "EUR",
+      "name": "INA-R-A"
+    },
+    "ADPL-R-A": {
+      "price": 19.4,
+      "currency": "EUR",
+      "name": "ADPL-R-A"
+    },
+    "PODR-R-A": {
+      "price": 153.0,
+      "currency": "EUR",
+      "name": "PODR-R-A"
+    },
+    "ZABA-R-A": {
+      "price": 23.2,
+      "currency": "EUR",
+      "name": "ZABA-R-A"
     }
   },
   "fx": {
@@ -1029,7 +1099,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.6396
+        "amount": 15.634201
       },
       {
         "date": "2026-10-15",
