@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:50:02Z",
+  "updated": "2026-12-30T04:05:54Z",
   "prices": {
     "AGNC": {
       "price": 8.15,
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3559.3,
+      "price": 3560.0,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 41.21,
+      "price": 41.25,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -215,6 +215,76 @@
       "price": 5.84,
       "currency": "EUR",
       "name": "INTESA SANPAOLO"
+    },
+    "HT-RA": {
+      "price": 39.5,
+      "currency": "EUR",
+      "name": "HT-RA"
+    },
+    "HT-R-A": {
+      "price": 39.5,
+      "currency": "EUR",
+      "name": "HT-R-A"
+    },
+    "IG-R-A": {
+      "price": 64.2,
+      "currency": "EUR",
+      "name": "IG-R-A"
+    },
+    "TOK-R-A": {
+      "price": 16.0,
+      "currency": "EUR",
+      "name": "TOK-R-A"
+    },
+    "BSQR": {
+      "price": 27.8,
+      "currency": "EUR",
+      "name": "BSQR"
+    },
+    "DLKV-R-A": {
+      "price": 13.9,
+      "currency": "EUR",
+      "name": "DLKV-R-A"
+    },
+    "KODT-R-A": {
+      "price": 4980.0,
+      "currency": "EUR",
+      "name": "KODT-R-A"
+    },
+    "KOEI-R-A": {
+      "price": 1138.0,
+      "currency": "EUR",
+      "name": "KOEI-R-A"
+    },
+    "JNAF-R-A": {
+      "price": 770.0,
+      "currency": "EUR",
+      "name": "JNAF-R-A"
+    },
+    "ERNT-R-A": {
+      "price": 232.0,
+      "currency": "EUR",
+      "name": "ERNT-R-A"
+    },
+    "INA-R-A": {
+      "price": 520.0,
+      "currency": "EUR",
+      "name": "INA-R-A"
+    },
+    "ADPL-R-A": {
+      "price": 19.6,
+      "currency": "EUR",
+      "name": "ADPL-R-A"
+    },
+    "PODR-R-A": {
+      "price": 153.0,
+      "currency": "EUR",
+      "name": "PODR-R-A"
+    },
+    "ZABA-R-A": {
+      "price": 23.0,
+      "currency": "EUR",
+      "name": "ZABA-R-A"
     }
   },
   "fx": {
@@ -1025,7 +1095,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.7168
+        "amount": 15.717601
       },
       {
         "date": "2026-10-15",
