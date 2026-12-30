@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:05:42Z",
+  "updated": "2026-12-30T21:20:10Z",
   "prices": {
     "AGNC": {
       "price": 8.0,
@@ -32,7 +32,7 @@
       "name": "CRISPR Therapeutics AG"
     },
     "IONQ": {
-      "price": 33.93,
+      "price": 33.92,
       "currency": "USD",
       "name": "IonQ, Inc."
     },
@@ -52,17 +52,17 @@
       "name": "Nebius Group N.V."
     },
     "LCTX": {
-      "price": 0.7298,
+      "price": 0.7276,
       "currency": "USD",
       "name": "Lineage Cell Therapeutics, Inc."
     },
     "DOCN": {
-      "price": 79.465,
+      "price": 79.5,
       "currency": "USD",
       "name": "DigitalOcean Holdings, Inc."
     },
     "D": {
-      "price": 66.25,
+      "price": 66.26,
       "currency": "USD",
       "name": "Dominion Energy, Inc."
     },
@@ -72,7 +72,7 @@
       "name": "QuantumScape Corporation"
     },
     "SMR": {
-      "price": 2.855,
+      "price": 2.85,
       "currency": "USD",
       "name": "NuScale Power Corporation"
     },
@@ -92,7 +92,7 @@
       "name": "Anthropic, PBC"
     },
     "IMNN": {
-      "price": 0.3245,
+      "price": 0.32,
       "currency": "USD",
       "name": "Imunon, Inc."
     },
@@ -102,7 +102,7 @@
       "name": "General Fusion Group Ltd."
     },
     "BRK.B": {
-      "price": 590.96,
+      "price": 591.36,
       "currency": "USD",
       "name": "Berkshire Hathaway Inc. New"
     },
@@ -207,7 +207,7 @@
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 40.575,
+      "price": 40.57,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1091,7 +1091,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.7488
+        "amount": 15.7486
       },
       {
         "date": "2026-10-15",
