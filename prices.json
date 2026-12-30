@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:20:20Z",
+  "updated": "2026-12-30T09:35:23Z",
   "prices": {
     "AGNC": {
       "price": 8.15,
@@ -117,82 +117,82 @@
       "name": "NervGen Pharma Corp."
     },
     "VUSA": {
-      "price": 110.2325,
+      "price": 110.277,
       "currency": "GBP",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "VWCE": {
-      "price": 172.86,
+      "price": 172.9,
       "currency": "EUR",
       "name": "Vanguard FTSE All-World U.ETF R"
     },
     "VUAA": {
-      "price": 143.46,
+      "price": 143.5,
       "currency": "USD",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.734,
+      "price": 8.752,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
     "EUNY": {
-      "price": 16.804,
+      "price": 16.814,
       "currency": "EUR",
       "name": "iShsV-EM Dividend UCITS ETF   R"
     },
     "FUSA": {
-      "price": 15.216,
+      "price": 15.208,
       "currency": "EUR",
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 116.25,
+      "price": 116.5,
       "currency": "EUR",
       "name": "VINCI"
     },
     "ACS": {
-      "price": 87.6,
+      "price": 87.7,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
     "FORTUM": {
-      "price": 22.79,
+      "price": 22.77,
       "currency": "EUR",
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 18.63,
+      "price": 18.66,
       "currency": "EUR",
       "name": "OVH"
     },
     "AV": {
-      "price": 771.8,
+      "price": 772.2,
       "currency": "GBp",
       "name": "AVIVA PLC ORD 32 17/19P"
     },
     "BATS": {
-      "price": 4547.0,
+      "price": 4551.0,
       "currency": "GBp",
       "name": "BRITISH AMERICAN TOBACCO PLC OR"
     },
     "LGEN": {
-      "price": 307.9,
+      "price": 308.0,
       "currency": "GBp",
       "name": "LEGAL & GENERAL GROUP PLC ORD 2"
     },
     "TW.": {
-      "price": 72.68,
+      "price": 72.596,
       "currency": "GBp",
       "name": "TAYLOR WIMPEY PLC ORD 1P"
     },
     "DGE": {
-      "price": 1917.5,
+      "price": 1918.5,
       "currency": "GBp",
       "name": "DIAGEO PLC ORD 28 101/108P"
     },
     "LLOY": {
-      "price": 95.24,
+      "price": 95.28,
       "currency": "GBp",
       "name": "LLOYDS BANKING GROUP PLC ORD 10"
     },
@@ -202,89 +202,19 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3566.2,
+      "price": 3561.4,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 41.42,
+      "price": 41.305,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
     "IES": {
-      "price": 5.854,
+      "price": 5.859,
       "currency": "EUR",
       "name": "INTESA SANPAOLO"
-    },
-    "HT-RA": {
-      "price": 39.5,
-      "currency": "EUR",
-      "name": "HT-RA"
-    },
-    "HT-R-A": {
-      "price": 39.5,
-      "currency": "EUR",
-      "name": "HT-R-A"
-    },
-    "IG-R-A": {
-      "price": 64.2,
-      "currency": "EUR",
-      "name": "IG-R-A"
-    },
-    "TOK-R-A": {
-      "price": 16.0,
-      "currency": "EUR",
-      "name": "TOK-R-A"
-    },
-    "BSQR": {
-      "price": 27.8,
-      "currency": "EUR",
-      "name": "BSQR"
-    },
-    "DLKV-R-A": {
-      "price": 13.9,
-      "currency": "EUR",
-      "name": "DLKV-R-A"
-    },
-    "KODT-R-A": {
-      "price": 4980.0,
-      "currency": "EUR",
-      "name": "KODT-R-A"
-    },
-    "KOEI-R-A": {
-      "price": 1138.0,
-      "currency": "EUR",
-      "name": "KOEI-R-A"
-    },
-    "JNAF-R-A": {
-      "price": 770.0,
-      "currency": "EUR",
-      "name": "JNAF-R-A"
-    },
-    "ERNT-R-A": {
-      "price": 232.0,
-      "currency": "EUR",
-      "name": "ERNT-R-A"
-    },
-    "INA-R-A": {
-      "price": 520.0,
-      "currency": "EUR",
-      "name": "INA-R-A"
-    },
-    "ADPL-R-A": {
-      "price": 19.6,
-      "currency": "EUR",
-      "name": "ADPL-R-A"
-    },
-    "PODR-R-A": {
-      "price": 153.0,
-      "currency": "EUR",
-      "name": "PODR-R-A"
-    },
-    "ZABA-R-A": {
-      "price": 23.0,
-      "currency": "EUR",
-      "name": "ZABA-R-A"
     }
   },
   "fx": {
@@ -1095,7 +1025,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.728801
+        "amount": 15.732
       },
       {
         "date": "2026-10-15",
