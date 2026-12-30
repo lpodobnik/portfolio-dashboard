@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:50:13Z",
+  "updated": "2026-12-30T07:05:59Z",
   "prices": {
     "AGNC": {
       "price": 8.15,
@@ -207,7 +207,7 @@
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 41.755,
+      "price": 41.725,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1095,7 +1095,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.71
+        "amount": 15.718401
       },
       {
         "date": "2026-10-15",
