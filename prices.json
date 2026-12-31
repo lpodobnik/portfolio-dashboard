@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-31T15:20:17Z",
+  "updated": "2026-12-31T15:35:35Z",
   "prices": {
     "AGNC": {
-      "price": 7.855,
+      "price": 7.84,
       "currency": "USD",
       "name": "AGNC Investment Corp."
     },
     "O": {
-      "price": 58.36,
+      "price": 58.325,
       "currency": "USD",
       "name": "Realty Income Corporation"
     },
     "AMZN": {
-      "price": 269.94,
+      "price": 269.73,
       "currency": "USD",
       "name": "Amazon.com, Inc."
     },
     "MSFT": {
-      "price": 458.88,
+      "price": 457.95,
       "currency": "USD",
       "name": "Microsoft Corporation"
     },
     "NVDA": {
-      "price": 136.107,
+      "price": 135.595,
       "currency": "USD",
       "name": "NVIDIA Corporation"
     },
     "CRSP": {
-      "price": 38.82,
+      "price": 38.855,
       "currency": "USD",
       "name": "CRISPR Therapeutics AG"
     },
     "IONQ": {
-      "price": 32.8,
+      "price": 32.907,
       "currency": "USD",
       "name": "IonQ, Inc."
     },
     "LXEO": {
-      "price": 2.83,
+      "price": 2.9,
       "currency": "USD",
       "name": "Lexeo Therapeutics, Inc."
     },
@@ -47,62 +47,62 @@
       "name": "Quantum Computing Inc."
     },
     "NBIS": {
-      "price": 87.59,
+      "price": 86.925,
       "currency": "USD",
       "name": "Nebius Group N.V."
     },
     "LCTX": {
-      "price": 0.7201,
+      "price": 0.7291,
       "currency": "USD",
       "name": "Lineage Cell Therapeutics, Inc."
     },
     "DOCN": {
-      "price": 79.0,
+      "price": 78.27,
       "currency": "USD",
       "name": "DigitalOcean Holdings, Inc."
     },
     "D": {
-      "price": 66.0,
+      "price": 65.92,
       "currency": "USD",
       "name": "Dominion Energy, Inc."
     },
     "QS": {
-      "price": 2.45,
+      "price": 2.46,
       "currency": "USD",
       "name": "QuantumScape Corporation"
     },
     "SMR": {
-      "price": 2.795,
+      "price": 2.765,
       "currency": "USD",
       "name": "NuScale Power Corporation"
     },
     "GOOG": {
-      "price": 277.346,
+      "price": 276.93,
       "currency": "USD",
       "name": "Alphabet Inc."
     },
     "RKLB": {
-      "price": 52.37,
+      "price": 52.28,
       "currency": "USD",
       "name": "Rocket Lab Corporation"
     },
     "ANT": {
-      "price": 145.82,
+      "price": 145.13,
       "currency": "USD",
       "name": "Anthropic, PBC"
     },
     "IMNN": {
-      "price": 0.316,
+      "price": 0.309,
       "currency": "USD",
       "name": "Imunon, Inc."
     },
     "GFUZ": {
-      "price": 5.46,
+      "price": 5.316,
       "currency": "USD",
       "name": "General Fusion Group Ltd."
     },
     "BRK.B": {
-      "price": 588.09,
+      "price": 587.1,
       "currency": "USD",
       "name": "Berkshire Hathaway Inc. New"
     },
@@ -215,76 +215,6 @@
       "price": 5.859,
       "currency": "EUR",
       "name": "INTESA SANPAOLO"
-    },
-    "HT-RA": {
-      "price": 39.1,
-      "currency": "EUR",
-      "name": "HT-RA"
-    },
-    "HT-R-A": {
-      "price": 39.1,
-      "currency": "EUR",
-      "name": "HT-R-A"
-    },
-    "IG-R-A": {
-      "price": 64.2,
-      "currency": "EUR",
-      "name": "IG-R-A"
-    },
-    "TOK-R-A": {
-      "price": 16.0,
-      "currency": "EUR",
-      "name": "TOK-R-A"
-    },
-    "BSQR": {
-      "price": 27.8,
-      "currency": "EUR",
-      "name": "BSQR"
-    },
-    "DLKV-R-A": {
-      "price": 14.3,
-      "currency": "EUR",
-      "name": "DLKV-R-A"
-    },
-    "KODT-R-A": {
-      "price": 4980.0,
-      "currency": "EUR",
-      "name": "KODT-R-A"
-    },
-    "KOEI-R-A": {
-      "price": 1138.0,
-      "currency": "EUR",
-      "name": "KOEI-R-A"
-    },
-    "JNAF-R-A": {
-      "price": 770.0,
-      "currency": "EUR",
-      "name": "JNAF-R-A"
-    },
-    "ERNT-R-A": {
-      "price": 234.0,
-      "currency": "EUR",
-      "name": "ERNT-R-A"
-    },
-    "INA-R-A": {
-      "price": 520.0,
-      "currency": "EUR",
-      "name": "INA-R-A"
-    },
-    "ADPL-R-A": {
-      "price": 19.15,
-      "currency": "EUR",
-      "name": "ADPL-R-A"
-    },
-    "PODR-R-A": {
-      "price": 151.0,
-      "currency": "EUR",
-      "name": "PODR-R-A"
-    },
-    "ZABA-R-A": {
-      "price": 23.2,
-      "currency": "EUR",
-      "name": "ZABA-R-A"
     }
   },
   "fx": {
@@ -1091,7 +1021,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.753401
+        "amount": 15.7482
       },
       {
         "date": "2026-10-15",
