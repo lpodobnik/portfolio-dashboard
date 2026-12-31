@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:05:44Z",
+  "updated": "2026-12-31T08:20:18Z",
   "prices": {
     "AGNC": {
       "price": 8.0,
@@ -117,7 +117,7 @@
       "name": "NervGen Pharma Corp."
     },
     "VUSA": {
-      "price": 109.58,
+      "price": 109.302,
       "currency": "GBP",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
@@ -127,7 +127,7 @@
       "name": "Vanguard FTSE All-World U.ETF R"
     },
     "VUAA": {
-      "price": 142.62,
+      "price": 141.8,
       "currency": "USD",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
@@ -147,12 +147,12 @@
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 116.55,
+      "price": 115.9,
       "currency": "EUR",
       "name": "VINCI"
     },
     "ACS": {
-      "price": 87.9,
+      "price": 87.5,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
@@ -162,37 +162,37 @@
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 18.86,
+      "price": 18.9,
       "currency": "EUR",
       "name": "OVH"
     },
     "AV": {
-      "price": 771.0,
+      "price": 768.4,
       "currency": "GBp",
       "name": "AVIVA PLC ORD 32 17/19P"
     },
     "BATS": {
-      "price": 4567.0,
+      "price": 4578.0,
       "currency": "GBp",
       "name": "BRITISH AMERICAN TOBACCO PLC OR"
     },
     "LGEN": {
-      "price": 305.9,
+      "price": 305.5,
       "currency": "GBp",
       "name": "LEGAL & GENERAL GROUP PLC ORD 2"
     },
     "TW.": {
-      "price": 71.68,
+      "price": 71.42,
       "currency": "GBp",
       "name": "TAYLOR WIMPEY PLC ORD 1P"
     },
     "DGE": {
-      "price": 1910.5,
+      "price": 1894.5,
       "currency": "GBp",
       "name": "DIAGEO PLC ORD 28 101/108P"
     },
     "LLOY": {
-      "price": 94.96,
+      "price": 94.7,
       "currency": "GBp",
       "name": "LLOYDS BANKING GROUP PLC ORD 10"
     },
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3581.4,
+      "price": 3572.0,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 42.505,
+      "price": 42.4,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1091,7 +1091,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.7856
+        "amount": 15.774601
       },
       {
         "date": "2026-10-15",
