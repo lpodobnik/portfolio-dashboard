@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:50:08Z",
+  "updated": "2026-12-31T10:05:41Z",
   "prices": {
     "AGNC": {
       "price": 8.0,
@@ -117,7 +117,7 @@
       "name": "NervGen Pharma Corp."
     },
     "VUSA": {
-      "price": 108.777,
+      "price": 108.83,
       "currency": "GBP",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
@@ -127,12 +127,12 @@
       "name": "Vanguard FTSE All-World U.ETF R"
     },
     "VUAA": {
-      "price": 141.58,
+      "price": 141.72,
       "currency": "USD",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.707,
+      "price": 8.711,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
@@ -147,12 +147,12 @@
       "name": "Fidelity US Quality Income ETFR"
     },
     "DG": {
-      "price": 115.05,
+      "price": 115.1,
       "currency": "EUR",
       "name": "VINCI"
     },
     "ACS": {
-      "price": 87.45,
+      "price": 87.55,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
@@ -162,7 +162,7 @@
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 19.14,
+      "price": 19.13,
       "currency": "EUR",
       "name": "OVH"
     },
@@ -172,7 +172,7 @@
       "name": "AVIVA PLC ORD 32 17/19P"
     },
     "BATS": {
-      "price": 4544.0,
+      "price": 4542.0,
       "currency": "GBp",
       "name": "BRITISH AMERICAN TOBACCO PLC OR"
     },
@@ -182,17 +182,17 @@
       "name": "LEGAL & GENERAL GROUP PLC ORD 2"
     },
     "TW.": {
-      "price": 71.18,
+      "price": 71.1,
       "currency": "GBp",
       "name": "TAYLOR WIMPEY PLC ORD 1P"
     },
     "DGE": {
-      "price": 1886.0,
+      "price": 1887.5,
       "currency": "GBp",
       "name": "DIAGEO PLC ORD 28 101/108P"
     },
     "LLOY": {
-      "price": 94.62,
+      "price": 94.6,
       "currency": "GBp",
       "name": "LLOYDS BANKING GROUP PLC ORD 10"
     },
@@ -1091,7 +1091,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.7172
+        "amount": 15.7204
       },
       {
         "date": "2026-10-15",
