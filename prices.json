@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:20:06Z",
+  "updated": "2026-12-31T21:35:26Z",
   "prices": {
     "AGNC": {
       "price": 7.89,
@@ -102,7 +102,7 @@
       "name": "General Fusion Group Ltd."
     },
     "BRK.B": {
-      "price": 586.94,
+      "price": 587.01,
       "currency": "USD",
       "name": "Berkshire Hathaway Inc. New"
     },
@@ -1091,7 +1091,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.7868
+        "amount": 15.788401
       },
       {
         "date": "2026-10-15",
