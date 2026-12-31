@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:05:41Z",
+  "updated": "2026-12-31T10:20:08Z",
   "prices": {
     "AGNC": {
       "price": 8.0,
@@ -117,7 +117,7 @@
       "name": "NervGen Pharma Corp."
     },
     "VUSA": {
-      "price": 108.83,
+      "price": 108.865,
       "currency": "GBP",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
@@ -127,12 +127,12 @@
       "name": "Vanguard FTSE All-World U.ETF R"
     },
     "VUAA": {
-      "price": 141.72,
+      "price": 141.76,
       "currency": "USD",
       "name": "VANGUARD FUNDS PLC VANGUARD S&P"
     },
     "EXIO": {
-      "price": 8.711,
+      "price": 8.7,
       "currency": "EUR",
       "name": "iShares EURO STOXX Select Divid"
     },
@@ -152,7 +152,7 @@
       "name": "VINCI"
     },
     "ACS": {
-      "price": 87.55,
+      "price": 87.6,
       "currency": "EUR",
       "name": "ACS,ACTIVIDADES DE CONSTRUCCION"
     },
@@ -162,7 +162,7 @@
       "name": "Fortum Corporation"
     },
     "OVH": {
-      "price": 19.13,
+      "price": 19.18,
       "currency": "EUR",
       "name": "OVH"
     },
@@ -172,27 +172,27 @@
       "name": "AVIVA PLC ORD 32 17/19P"
     },
     "BATS": {
-      "price": 4542.0,
+      "price": 4546.0,
       "currency": "GBp",
       "name": "BRITISH AMERICAN TOBACCO PLC OR"
     },
     "LGEN": {
-      "price": 304.4,
+      "price": 304.5,
       "currency": "GBp",
       "name": "LEGAL & GENERAL GROUP PLC ORD 2"
     },
     "TW.": {
-      "price": 71.1,
+      "price": 70.92,
       "currency": "GBp",
       "name": "TAYLOR WIMPEY PLC ORD 1P"
     },
     "DGE": {
-      "price": 1887.5,
+      "price": 1888.0,
       "currency": "GBp",
       "name": "DIAGEO PLC ORD 28 101/108P"
     },
     "LLOY": {
-      "price": 94.6,
+      "price": 94.66,
       "currency": "GBp",
       "name": "LLOYDS BANKING GROUP PLC ORD 10"
     },
@@ -202,12 +202,12 @@
       "name": "AVICANNA INC"
     },
     "XAU": {
-      "price": 3575.3,
+      "price": 3574.9,
       "currency": "USD",
       "name": "Gold Feb 27"
     },
     "XAG": {
-      "price": 42.48,
+      "price": 42.53,
       "currency": "USD",
       "name": "Silver Mar 27"
     },
@@ -1091,7 +1091,7 @@
       },
       {
         "date": "2026-04-16",
-        "amount": 15.7204
+        "amount": 15.7328
       },
       {
         "date": "2026-10-15",
